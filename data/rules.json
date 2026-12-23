@@ -1,0 +1,991 @@
+{
+  "accelerometer" : {
+    "addresses" : [
+      "0x53",
+      "0x1D"
+    ],
+    "analog" : [
+
+    ],
+    "caution" : "Some versions accept 3.3 V only, so check yours before using 5 V.",
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SDA"
+      ],
+      [
+        "SCL"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "bluetooth" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "TXD",
+        "RXD"
+      ]
+    ],
+    "outputs" : [
+      "STATE",
+      "TXD"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      5.5
+    ]
+  },
+  "bme280" : {
+    "addresses" : [
+      "0x76",
+      "0x77"
+    ],
+    "analog" : [
+
+    ],
+    "caution" : "Some versions accept 3.3 V only, so check yours before using 5 V.",
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SDA"
+      ],
+      [
+        "SCL"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "dht11" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "DATA"
+      ]
+    ],
+    "outputs" : [
+      "DATA"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "esp-01" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "TX"
+      ],
+      [
+        "RX"
+      ]
+    ],
+    "outputs" : [
+      "TX"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3,
+      3.6000000000000001
+    ]
+  },
+  "gas-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "AO",
+        "DO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      5.5
+    ]
+  },
+  "gsm" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "TXD"
+      ],
+      [
+        "RXD"
+      ]
+    ],
+    "outputs" : [
+      "TXD"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.3999999999999999,
+      4.4000000000000004
+    ]
+  },
+  "hall-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "S",
+        "DO",
+        "AO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO",
+      "S"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      4.5,
+      24
+    ]
+  },
+  "hc-sr04" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "TRIG"
+      ],
+      [
+        "ECHO"
+      ]
+    ],
+    "outputs" : [
+      "ECHO"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      5.5
+    ]
+  },
+  "ir-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "OUT"
+      ]
+    ],
+    "outputs" : [
+      "OUT"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "joystick" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "VRX",
+      "VRY"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "VRX",
+        "VRY",
+        "SW"
+      ]
+    ],
+    "outputs" : [
+      "SW",
+      "VRX",
+      "VRY"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "lcd" : {
+    "addresses" : [
+      "0x27",
+      "0x3F"
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SDA",
+        "RS"
+      ],
+      [
+        "SCL",
+        "E"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      5.5
+    ]
+  },
+  "ldr" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "AO",
+        "DO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO"
+    ],
+    "pinPowered" : true,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "motor-driver" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "IN1",
+        "IN2",
+        "IN3",
+        "IN4"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+      "ENA",
+      "ENB"
+    ],
+    "supply" : null
+  },
+  "mpu6050" : {
+    "addresses" : [
+      "0x68",
+      "0x69"
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SDA"
+      ],
+      [
+        "SCL"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "nrf24l01" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SCK"
+      ],
+      [
+        "MOSI"
+      ],
+      [
+        "MISO"
+      ],
+      [
+        "CE"
+      ],
+      [
+        "CSN"
+      ]
+    ],
+    "outputs" : [
+      "IRQ",
+      "MISO"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3,
+      3.6000000000000001
+    ]
+  },
+  "piezo-buzzer" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "+",
+        "S"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : null
+  },
+  "pir" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "OUT"
+      ]
+    ],
+    "outputs" : [
+      "OUT"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      12
+    ]
+  },
+  "potentiometer" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "WIPER"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "WIPER"
+      ]
+    ],
+    "outputs" : [
+      "WIPER"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "push-button" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : false,
+    "needs" : [
+      [
+        "LEG1"
+      ],
+      [
+        "LEG2"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : null
+  },
+  "rain-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "AO",
+        "DO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO"
+    ],
+    "pinPowered" : true,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "rc522" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SCK"
+      ],
+      [
+        "MOSI"
+      ],
+      [
+        "MISO"
+      ],
+      [
+        "SDA"
+      ]
+    ],
+    "outputs" : [
+      "IRQ",
+      "MISO"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3,
+      3.6000000000000001
+    ]
+  },
+  "reed-switch" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "DO",
+        "S"
+      ]
+    ],
+    "outputs" : [
+      "DO",
+      "S"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "relay" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "IN"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      5.5
+    ]
+  },
+  "rotary-encoder" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "CLK"
+      ],
+      [
+        "DT"
+      ]
+    ],
+    "outputs" : [
+      "CLK",
+      "DT",
+      "SW"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "servo" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "ORANGE",
+        "YELLOW",
+        "WHITE"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      4.7999999999999998,
+      6
+    ]
+  },
+  "soil-moisture" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "AO",
+        "DO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO"
+    ],
+    "pinPowered" : true,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "sound-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "OUT",
+        "DO",
+        "AO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO",
+      "OUT"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "ssd1306" : {
+    "addresses" : [
+      "0x3C",
+      "0x3D"
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : true,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SDA"
+      ],
+      [
+        "SCL"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "stepper-driver" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "IN1"
+      ],
+      [
+        "IN2"
+      ],
+      [
+        "IN3"
+      ],
+      [
+        "IN4"
+      ]
+    ],
+    "outputs" : [
+
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      5,
+      12
+    ]
+  },
+  "tcrt5000" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "AO"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "AO",
+        "DO"
+      ]
+    ],
+    "outputs" : [
+      "AO",
+      "DO"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "touch-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "SIG",
+        "I/O"
+      ]
+    ],
+    "outputs" : [
+      "I/O",
+      "SIG"
+    ],
+    "pinPowered" : false,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  },
+  "water-sensor" : {
+    "addresses" : [
+
+    ],
+    "analog" : [
+      "S"
+    ],
+    "caution" : null,
+    "gentle" : false,
+    "hasGround" : true,
+    "needs" : [
+      [
+        "S"
+      ]
+    ],
+    "outputs" : [
+      "S"
+    ],
+    "pinPowered" : true,
+    "pwm" : [
+
+    ],
+    "supply" : [
+      3.2999999999999998,
+      5
+    ]
+  }
+}

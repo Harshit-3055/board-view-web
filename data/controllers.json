@@ -1,0 +1,2075 @@
+{
+  "boards" : {
+    "arduino-leonardo" : {
+      "analog" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+
+      },
+      "codeAliases" : {
+        "A0" : [
+          "18"
+        ],
+        "A1" : [
+          "19"
+        ],
+        "A2" : [
+          "20"
+        ],
+        "A3" : [
+          "21"
+        ],
+        "A4" : [
+          "22"
+        ],
+        "A5" : [
+          "23"
+        ]
+      },
+      "digital" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "Arduino",
+      "light" : "D13",
+      "logic" : 5,
+      "miso" : "ICSP",
+      "mosi" : "ICSP",
+      "movesBuses" : false,
+      "name" : "Arduino Leonardo",
+      "prefix" : "D",
+      "pwm" : [
+        "D3",
+        "D5",
+        "D6",
+        "D9",
+        "D10",
+        "D11",
+        "D13"
+      ],
+      "sck" : "ICSP",
+      "scl" : "D3",
+      "sda" : "D2"
+    },
+    "arduino-mega-2560" : {
+      "analog" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "D0" : "it's used for uploading code",
+        "D1" : "it's used for uploading code"
+      },
+      "codeAliases" : {
+        "A0" : [
+          "54"
+        ],
+        "A1" : [
+          "55"
+        ],
+        "A2" : [
+          "56"
+        ],
+        "A3" : [
+          "57"
+        ],
+        "A4" : [
+          "58"
+        ],
+        "A5" : [
+          "59"
+        ],
+        "A6" : [
+          "60"
+        ],
+        "A7" : [
+          "61"
+        ],
+        "A8" : [
+          "62"
+        ],
+        "A9" : [
+          "63"
+        ],
+        "A10" : [
+          "64"
+        ],
+        "A11" : [
+          "65"
+        ],
+        "A12" : [
+          "66"
+        ],
+        "A13" : [
+          "67"
+        ],
+        "A14" : [
+          "68"
+        ],
+        "A15" : [
+          "69"
+        ]
+      },
+      "digital" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19",
+        "D20",
+        "D21",
+        "D22",
+        "D23",
+        "D24",
+        "D25",
+        "D26",
+        "D27",
+        "D28",
+        "D29",
+        "D30",
+        "D31",
+        "D32",
+        "D33",
+        "D34",
+        "D35",
+        "D36",
+        "D37",
+        "D38",
+        "D39",
+        "D40",
+        "D41",
+        "D42",
+        "D43",
+        "D44",
+        "D45",
+        "D46",
+        "D47",
+        "D48",
+        "D49",
+        "D50",
+        "D51",
+        "D52",
+        "D53"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "Arduino",
+      "light" : "D13",
+      "logic" : 5,
+      "miso" : "D50",
+      "mosi" : "D51",
+      "movesBuses" : false,
+      "name" : "Arduino Mega 2560",
+      "prefix" : "D",
+      "pwm" : [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "D44",
+        "D45",
+        "D46"
+      ],
+      "sck" : "D52",
+      "scl" : "D21",
+      "sda" : "D20"
+    },
+    "arduino-nano" : {
+      "analog" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "D0" : "it's used for uploading code",
+        "D1" : "it's used for uploading code"
+      },
+      "codeAliases" : {
+        "A0" : [
+          "14"
+        ],
+        "A1" : [
+          "15"
+        ],
+        "A2" : [
+          "16"
+        ],
+        "A3" : [
+          "17"
+        ],
+        "A4" : [
+          "18"
+        ],
+        "A5" : [
+          "19"
+        ],
+        "A6" : [
+          "20"
+        ],
+        "A7" : [
+          "21"
+        ]
+      },
+      "digital" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "Arduino",
+      "light" : "D13",
+      "logic" : 5,
+      "miso" : "D12",
+      "mosi" : "D11",
+      "movesBuses" : false,
+      "name" : "Arduino Nano",
+      "prefix" : "D",
+      "pwm" : [
+        "D3",
+        "D5",
+        "D6",
+        "D9",
+        "D10",
+        "D11"
+      ],
+      "sck" : "D13",
+      "scl" : "A5",
+      "sda" : "A4"
+    },
+    "arduino-uno" : {
+      "analog" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "D0" : "it's used for uploading code",
+        "D1" : "it's used for uploading code"
+      },
+      "codeAliases" : {
+        "A0" : [
+          "14"
+        ],
+        "A1" : [
+          "15"
+        ],
+        "A2" : [
+          "16"
+        ],
+        "A3" : [
+          "17"
+        ],
+        "A4" : [
+          "18"
+        ],
+        "A5" : [
+          "19"
+        ],
+        "A6" : [
+          "20"
+        ],
+        "A7" : [
+          "21"
+        ]
+      },
+      "digital" : [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "Arduino",
+      "light" : "D13",
+      "logic" : 5,
+      "miso" : "D12",
+      "mosi" : "D11",
+      "movesBuses" : false,
+      "name" : "Arduino Uno",
+      "prefix" : "D",
+      "pwm" : [
+        "D3",
+        "D5",
+        "D6",
+        "D9",
+        "D10",
+        "D11"
+      ],
+      "sck" : "D13",
+      "scl" : "A5",
+      "sda" : "A4"
+    },
+    "esp32" : {
+      "analog" : [
+        "GPIO0",
+        "GPIO2",
+        "GPIO4",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27",
+        "GPIO32",
+        "GPIO33",
+        "GPIO34",
+        "GPIO35",
+        "GPIO36",
+        "GPIO39"
+      ],
+      "analogWithoutWiFi" : [
+        "GPIO0",
+        "GPIO2",
+        "GPIO4",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "avoid" : {
+        "GPIO0" : "it affects how the board starts",
+        "GPIO2" : "it affects how the board starts",
+        "GPIO12" : "it affects how the board starts",
+        "GPIO15" : "it affects how the board starts"
+      },
+      "codeAliases" : {
+        "GPIO0" : [
+          "A11"
+        ],
+        "GPIO2" : [
+          "A12"
+        ],
+        "GPIO4" : [
+          "A10"
+        ],
+        "GPIO12" : [
+          "A15"
+        ],
+        "GPIO13" : [
+          "A14"
+        ],
+        "GPIO14" : [
+          "A16"
+        ],
+        "GPIO15" : [
+          "A13"
+        ],
+        "GPIO25" : [
+          "A18"
+        ],
+        "GPIO26" : [
+          "A19"
+        ],
+        "GPIO27" : [
+          "A17"
+        ],
+        "GPIO32" : [
+          "A4"
+        ],
+        "GPIO33" : [
+          "A5"
+        ],
+        "GPIO34" : [
+          "A6"
+        ],
+        "GPIO35" : [
+          "A7"
+        ],
+        "GPIO36" : [
+          "A0"
+        ],
+        "GPIO39" : [
+          "A3"
+        ]
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO2",
+        "GPIO4",
+        "GPIO5",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27",
+        "GPIO32",
+        "GPIO33",
+        "GPIO34",
+        "GPIO35",
+        "GPIO36",
+        "GPIO39"
+      ],
+      "extra" : {
+        "VN" : "GPIO39",
+        "VP" : "GPIO36"
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+        "GPIO34",
+        "GPIO35",
+        "GPIO36",
+        "GPIO39"
+      ],
+      "language" : "Arduino",
+      "light" : "GPIO2",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO19",
+      "mosi" : "GPIO23",
+      "movesBuses" : true,
+      "name" : "ESP32",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO2",
+        "GPIO4",
+        "GPIO5",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27",
+        "GPIO32",
+        "GPIO33"
+      ],
+      "sck" : "GPIO18",
+      "scl" : "GPIO22",
+      "sda" : "GPIO21"
+    },
+    "esp8266" : {
+      "analog" : [
+        "A0"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "D3" : "it affects how the board starts",
+        "D4" : "it affects how the board starts",
+        "D8" : "it affects how the board starts"
+      },
+      "codeAliases" : {
+        "D0" : [
+          "16"
+        ],
+        "D1" : [
+          "5"
+        ],
+        "D2" : [
+          "4"
+        ],
+        "D3" : [
+          "0"
+        ],
+        "D4" : [
+          "2"
+        ],
+        "D5" : [
+          "14"
+        ],
+        "D6" : [
+          "12"
+        ],
+        "D7" : [
+          "13"
+        ],
+        "D8" : [
+          "15"
+        ]
+      },
+      "digital" : [
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "extra" : {
+        "GPIO0" : "D3",
+        "GPIO2" : "D4",
+        "GPIO4" : "D2",
+        "GPIO5" : "D1",
+        "GPIO12" : "D6",
+        "GPIO13" : "D7",
+        "GPIO14" : "D5",
+        "GPIO15" : "D8",
+        "GPIO16" : "D0"
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "Arduino",
+      "light" : "D4",
+      "logic" : 3.2999999999999998,
+      "miso" : "D6",
+      "mosi" : "D7",
+      "movesBuses" : true,
+      "name" : "ESP8266 NodeMCU",
+      "prefix" : "D",
+      "pwm" : [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "sck" : "D5",
+      "scl" : "D1",
+      "sda" : "D2"
+    },
+    "pico" : {
+      "analog" : [
+        "GP26",
+        "GP27",
+        "GP28"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+
+      },
+      "codeAliases" : {
+        "GP26" : [
+          "A0"
+        ],
+        "GP27" : [
+          "A1"
+        ],
+        "GP28" : [
+          "A2"
+        ]
+      },
+      "digital" : [
+        "GP0",
+        "GP1",
+        "GP2",
+        "GP3",
+        "GP4",
+        "GP5",
+        "GP6",
+        "GP7",
+        "GP8",
+        "GP9",
+        "GP10",
+        "GP11",
+        "GP12",
+        "GP13",
+        "GP14",
+        "GP15",
+        "GP16",
+        "GP17",
+        "GP18",
+        "GP19",
+        "GP20",
+        "GP21",
+        "GP22",
+        "GP26",
+        "GP27",
+        "GP28"
+      ],
+      "extra" : {
+        "3V3(OUT)" : "3.3V",
+        "3V3OUT" : "3.3V",
+        "A0" : "GP26",
+        "A1" : "GP27",
+        "A2" : "GP28",
+        "ADC0" : "GP26",
+        "ADC1" : "GP27",
+        "ADC2" : "GP28",
+        "VSYS" : "VIN"
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "MicroPython",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GP16",
+      "mosi" : "GP19",
+      "movesBuses" : true,
+      "name" : "Raspberry Pi Pico",
+      "prefix" : "GP",
+      "pwm" : [
+        "GP0",
+        "GP1",
+        "GP2",
+        "GP3",
+        "GP4",
+        "GP5",
+        "GP6",
+        "GP7",
+        "GP8",
+        "GP9",
+        "GP10",
+        "GP11",
+        "GP12",
+        "GP13",
+        "GP14",
+        "GP15",
+        "GP16",
+        "GP17",
+        "GP18",
+        "GP19",
+        "GP20",
+        "GP21",
+        "GP22",
+        "GP26",
+        "GP27",
+        "GP28"
+      ],
+      "sck" : "GP18",
+      "scl" : "GP5",
+      "sda" : "GP4"
+    },
+    "rpi-1-a-plus" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-1-b-plus" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-2-b" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-3-a-plus" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-3-b" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-3-b-plus" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-4-b" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-5" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-zero" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-zero-2-w" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-zero-w" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "rpi-zero-wh" : {
+      "analog" : [
+
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "GPIO0" : "it's reserved for add-on boards",
+        "GPIO1" : "it's reserved for add-on boards",
+        "GPIO14" : "it's used for the serial console",
+        "GPIO15" : "it's used for the serial console"
+      },
+      "codeAliases" : {
+
+      },
+      "digital" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "extra" : {
+
+      },
+      "hasVIN" : false,
+      "inputOnly" : [
+
+      ],
+      "language" : "Python",
+      "light" : "",
+      "logic" : 3.2999999999999998,
+      "miso" : "GPIO9",
+      "mosi" : "GPIO10",
+      "movesBuses" : false,
+      "name" : "Raspberry Pi",
+      "prefix" : "GPIO",
+      "pwm" : [
+        "GPIO0",
+        "GPIO1",
+        "GPIO2",
+        "GPIO3",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7",
+        "GPIO8",
+        "GPIO9",
+        "GPIO10",
+        "GPIO11",
+        "GPIO12",
+        "GPIO13",
+        "GPIO14",
+        "GPIO15",
+        "GPIO16",
+        "GPIO17",
+        "GPIO18",
+        "GPIO19",
+        "GPIO20",
+        "GPIO21",
+        "GPIO22",
+        "GPIO23",
+        "GPIO24",
+        "GPIO25",
+        "GPIO26",
+        "GPIO27"
+      ],
+      "sck" : "GPIO11",
+      "scl" : "GPIO3",
+      "sda" : "GPIO2"
+    },
+    "wemos" : {
+      "analog" : [
+        "A0"
+      ],
+      "analogWithoutWiFi" : [
+
+      ],
+      "avoid" : {
+        "D3" : "it affects how the board starts",
+        "D4" : "it affects how the board starts",
+        "D8" : "it affects how the board starts"
+      },
+      "codeAliases" : {
+        "D0" : [
+          "16"
+        ],
+        "D1" : [
+          "5"
+        ],
+        "D2" : [
+          "4"
+        ],
+        "D3" : [
+          "0"
+        ],
+        "D4" : [
+          "2"
+        ],
+        "D5" : [
+          "14"
+        ],
+        "D6" : [
+          "12"
+        ],
+        "D7" : [
+          "13"
+        ],
+        "D8" : [
+          "15"
+        ]
+      },
+      "digital" : [
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "extra" : {
+        "GPIO0" : "D3",
+        "GPIO2" : "D4",
+        "GPIO4" : "D2",
+        "GPIO5" : "D1",
+        "GPIO12" : "D6",
+        "GPIO13" : "D7",
+        "GPIO14" : "D5",
+        "GPIO15" : "D8",
+        "GPIO16" : "D0"
+      },
+      "hasVIN" : true,
+      "inputOnly" : [
+
+      ],
+      "language" : "Arduino",
+      "light" : "D4",
+      "logic" : 3.2999999999999998,
+      "miso" : "D6",
+      "mosi" : "D7",
+      "movesBuses" : true,
+      "name" : "Wemos D1 mini",
+      "prefix" : "D",
+      "pwm" : [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "sck" : "D5",
+      "scl" : "D1",
+      "sda" : "D2"
+    }
+  },
+  "ids" : [
+    "arduino-uno",
+    "arduino-nano",
+    "arduino-leonardo",
+    "arduino-mega-2560",
+    "esp32",
+    "esp8266",
+    "wemos",
+    "pico",
+    "rpi-5",
+    "rpi-4-b",
+    "rpi-3-b-plus",
+    "rpi-3-b",
+    "rpi-3-a-plus",
+    "rpi-2-b",
+    "rpi-1-b-plus",
+    "rpi-1-a-plus",
+    "rpi-zero-2-w",
+    "rpi-zero-wh",
+    "rpi-zero-w",
+    "rpi-zero"
+  ],
+  "raspberryPis" : [
+    "rpi-5",
+    "rpi-4-b",
+    "rpi-3-b-plus",
+    "rpi-3-b",
+    "rpi-3-a-plus",
+    "rpi-2-b",
+    "rpi-1-b-plus",
+    "rpi-1-a-plus",
+    "rpi-zero-2-w",
+    "rpi-zero-wh",
+    "rpi-zero-w",
+    "rpi-zero"
+  ]
+}

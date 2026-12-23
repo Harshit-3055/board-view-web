@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-night: #0b0d0f;
+  --color-panel: #171b1d;
+  --color-raised: #1f2427;
+  --color-mint: #6bf8ad;
+  --color-ink: #051711;
+  --color-muted: #a5adb2;
+  --color-soft: #d5dadc;
+  --color-edge: rgb(255 255 255 / 0.1);
+  --color-power: #ff6560;
+  --color-ground: #a3a8ab;
+  --color-warn: #ffa63d;
+  --font-sans: var(--font-text), system-ui, sans-serif;
+  --font-display: var(--font-display-face), system-ui, sans-serif;
+  --font-mono: var(--font-code), ui-monospace, monospace;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html { color-scheme: dark; background: var(--color-night); -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body { background: var(--color-night); color: white; font-family: var(--font-sans); min-height: 100dvh; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 750; letter-spacing: -0.022em; text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+  button, [role="button"], a, summary { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled), summary { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-mint); outline-offset: 3px; border-radius: 0.375rem; }
+  ::selection { background: var(--color-mint); color: var(--color-ink); }
+  dialog { color: inherit; }
+}
+
+/* The dotted cutting mat behind every board, as in the iPhone app. */
+@utility mat {
+  background-color: #1a1d1f;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.13) 0.85px, transparent 1.2px),
+    radial-gradient(ellipse at 45% 38%, #34393c, #1a1d1f 72%);
+  background-size: 15px 15px, 100% 100%;
+}
+
+@utility no-scrollbar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
+
+/* Sheets slide up on phones and appear in the middle of larger screens. */
+@utility sheet {
+  margin: auto auto 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 92dvh;
+  border-radius: 1.5rem 1.5rem 0 0;
+  background: var(--color-night);
+  border: 1px solid var(--color-edge);
+  overflow: hidden;
+  opacity: 0;
+  translate: 0 2rem;
+  transition: opacity 0.2s, translate 0.25s cubic-bezier(0.2, 0.9, 0.3, 1), display 0.25s allow-discrete, overlay 0.25s allow-discrete;
+  &[open] { display: flex; flex-direction: column; opacity: 1; translate: 0 0; }
+  @starting-style { &[open] { opacity: 0; translate: 0 2rem; } }
+  &::backdrop { background: rgb(0 0 0 / 0.65); }
+  @variant sm { margin: auto; max-width: min(40rem, 92vw); max-height: 88dvh; border-radius: 1.5rem; }
+}
+
+@keyframes travel { to { stroke-dashoffset: -260; } }
+@keyframes appear { from { opacity: 0; transform: translateY(6px); } }
+.appear { animation: appear 0.3s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  html, body { background: white; color: black; color-scheme: light; }
+  .no-print { display: none !important; }
+  .print-ink { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .print-plain, .print-plain *:not(.print-ink) { background: none !important; color: black !important; border-color: #bbb !important; box-shadow: none !important; }
+}
